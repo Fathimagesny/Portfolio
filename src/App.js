@@ -37,10 +37,7 @@ function App() {
       <section className="hero">
 
         <div className="left fade-left">
-          {/* <img
-            src="https://via.placeholder.com/300"
-            alt="profile"
-          /> */}
+          
           <h1 className="name">Fathima Gesny</h1>
         </div>
 
@@ -66,9 +63,9 @@ function App() {
           <div className="card">
 
             <div className="slider">
-              <img src={img1} className={index === 0 ? "slide active" : "slide"} />
-              <img src={img2} className={index === 1 ? "slide active" : "slide"} />
-              <img src={img3} className={index === 2 ? "slide active" : "slide"} />
+              <img src={img1} alt="Recipe app screen 1" className={index === 0 ? "slide active" : "slide"} />
+              <img src={img2} alt="Recipe app screen 1" className={index === 1 ? "slide active" : "slide"} />
+              <img src={img3} alt="Recipe app screen 1" className={index === 2 ? "slide active" : "slide"} />
             </div>
 
             <h3>Recipe App UI</h3>
@@ -85,9 +82,9 @@ design, smooth navigation, and user-friendly mobile experience.
           {/* SECOND CARD */}
           <div className="card">
             <div className="slider">
-              <img src={img4} className={index === 0 ? "slide active" : "slide"} />
-              <img src={img5} className={index === 1 ? "slide active" : "slide"} />
-              <img src={img6} className={index === 2 ? "slide active" : "slide"} />
+              <img src={img4} alt="Recipe app screen 1" className={index === 0 ? "slide active" : "slide"} />
+              <img src={img5} alt="Recipe app screen 1" className={index === 1 ? "slide active" : "slide"} />
+              <img src={img6} alt="Recipe app screen 1" className={index === 2 ? "slide active" : "slide"} />
             </div>
 
             <h3>UI Practice project</h3>
