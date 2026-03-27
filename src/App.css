@@ -1,38 +1,278 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #3b0d0d;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #3b0d0d;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
+.logo {
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: white;
+  position: relative;
+}
+
+/* underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  left: 0;
+  bottom: -4px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+/* LEFT */
+.left {
+  position: relative;
+}
+
+.left img {
+  width: 280px;
+  border-radius: 10px;
+}
+
+.name {
+  position: absolute;
+  left: -0px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 60px;
+  opacity: 0.5;
+  color: #ffcccc;
+}
+
+/* RIGHT */
+.right {
+  max-width: 400px;
+}
+
+.right h1 {
+  font-size: 40px;
+  color: white;
+}
+
+.right p {
+  color: white;
+}
+
+.right button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #8b2c2c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.right button:hover {
+  transform: scale(1.05);
+  background: #a94444;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 60px;
+}
+
+.project-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #ffcccc;
+  color: #3b0d0d;
+  padding: 30px;
+  flex: 1;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+}
+
+/* ANIMATIONS */
+.fade-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: fadeLeft 1s forwards;
+}
+
+.fade-right {
+  opacity: 0;
+  transform: translateX(50px);
+  animation: fadeRight 1s forwards;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1s forwards;
+  animation-delay: 0.5s;
+}
+
+/* KEYFRAMES */
+@keyframes fadeLeft {
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateX(0);
   }
+}
+
+@keyframes fadeRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PROJECT IMAGE */
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* SLIDER */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #2a0a0a;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* SECTION */
+.section {
+  padding: 60px;
+}
+
+/* INTERNSHIP GRID */
+.internship-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.intern-card {
+  background: #ffcccc;
+  color: #3b0d0d;
+  padding: 20px;
+  /* border-radius: 12px; */
+  flex: 1;
+  transition: 0.3s;
+}
+
+.intern-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* CONTACT BOX */
+.contact-box {
+  background: #ffcccc;
+  color: #3b0d0d;
+  border-radius: 15px;
+  margin: 40px 60px;
+  padding: 30px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+
+
+
+
+.card {
+  position: relative;
+}
+
+/* DATE BADGE */
+.date-badge {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  background: #8b2c2c; /* maroon theme */
+  color: white;
+   opacity: 0.8;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+/* MONTH
+.date-badge span {
+  display: block;
+  font-size: 10px;
+  opacity: 0.8;
+  letter-spacing: 1px;
+} */
+
+/* DATE RANGE */
+.date-badge b {
+  font-size: 14px;
+  font-weight: bold;
 }
